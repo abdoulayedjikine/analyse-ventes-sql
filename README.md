@@ -34,4 +34,4 @@ Les principales opérations SQL effectuées sont :
 
 ## 6. Auteur
 
-Projet réalisé dans le cadre d'un apprentissage pratique du langage SQL.
+Projet réalisé dans le cadre d'un apprentissage pratique du langage SQL pour une formation en Data Platform Engineer organiser par 1000TechLeaders
